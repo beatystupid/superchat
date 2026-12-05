@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "superchat",
+	"version": "1.0.0",
+	"name": "Superchat",
+	"description": "Adds /superchat (broadcast) and /superwhisper (private) styled chat commands.",
+	"authors": [
+		"You"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.superchat.SuperchatMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
